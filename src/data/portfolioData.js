@@ -41,7 +41,7 @@ export const skillsData = {
   ]
 };
 
-// Projects list: Chronosmatch first, followed by QuizMaster and ChatZPT
+// Projects list: Chronosmatch, HealthMate, QuizMaster, ChatZPT
 export const projectsData = [
   {
     id: 1,
@@ -54,15 +54,24 @@ export const projectsData = [
   },
   {
     id: 2,
+    name: "HealthMate",
+    tagline: "Plain-Language Comprehension for Medical Paperwork",
+    description: "Intelligent healthcare assistant turning complex prescriptions, medicine strips, and lab reports into clear, plain-language insights using safe on-device OCR and AI analysis.",
+    url: "https://my-health-mate-sandy.vercel.app",
+    github: "https://github.com/dinu18s/HealthMate",
+    actionLabel: "Launch HealthMate"
+  },
+  {
+    id: 3,
     name: "QuizMaster",
     tagline: "Interactive Quiz & Knowledge Testing Platform",
     description: "Dynamic web-based quiz application featuring categorized timed questions, real-time score tracking, responsive UI, and instant analytical feedback.",
     url: "https://dinu18s.github.io/QuizMaster/",
-    github: "https://github.com/dinu18s",
+    github: "https://github.com/dinu18s/QuizMaster",
     actionLabel: "Launch Live Quiz"
   },
   {
-    id: 3,
+    id: 4,
     name: "ChatZPT",
     tagline: "AI-Powered Conversational Assistant",
     description: "Interactive modern chat application with real-time responsive messaging interface, conversational prompts, smooth animations, and clean state management.",
