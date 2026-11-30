@@ -294,3 +294,10 @@ html:not(.dark) ::-webkit-scrollbar-thumb {
 html:not(.dark) ::-webkit-scrollbar-thumb:hover {
   background: rgba(2, 132, 199, 0.7);
 }
+
+/* Custom Stylish Cursor for Fine Pointer Devices */
+@media (pointer: fine) {
+  body, a, button, [role="button"], [role="link"], .cursor-pointer, input, textarea, select {
+    cursor: none !important;
+  }
+}
